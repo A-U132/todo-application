@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks - Todo App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Daily Tasks</h1>
+  <p>Plan your day, stay organized!</p>
+</header>
+
+<main>
+  <!-- Add Task Form -->
+  <section class="add-task">
+    <h2>Add New Task</h2>
+    <form>
+      <label>Task Name</label>
+      <input type="text" placeholder="Enter task name" required>
+
+      <label>Due Date</label>
+      <input type="date" required>
+
+      <label>Priority</label>
+      <select>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <button type="submit">Add Task</button>
+    </form>
+  </section>
+
+  <!-- Task List -->
+  <section class="task-list">
+    <h2>My Tasks</h2>
+    <ul>
+      <li>
+        <input type="checkbox">
+        <span>Complete HTML Assignment</span>
+        <span class="priority high">High</span>
+        <span>2027-01-02</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span>Watch DigiSkills Lecture</span>
+        <span class="priority medium">Medium</span>
+        <span>2027-01-03</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li class="done">
+        <input type="checkbox" checked>
+        <span>Revise CSS Flexbox</span>
+        <span class="priority low">Low</span>
+        <span>2027-01-01</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span>Practice Git Commands</span>
+        <span class="priority high">High</span>
+        <span>2027-01-04</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span>Read MERN Notes</span>
+        <span class="priority medium">Medium</span>
+        <span>2027-01-05</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 My Daily Tasks | DigiSkills Batch-05</p>
+</footer>
+
+</body>
+</html>
